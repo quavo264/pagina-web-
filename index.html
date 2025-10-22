@@ -6,19 +6,42 @@
     body {
       background-color: fuchsia; /* Fondo rosa fucsia */
       display: flex;
-      justify-content: center; /* Centrar horizontalmente */
-      align-items: center;     /* Centrar verticalmente */
-      height: 100vh;           /* Altura total de la pantalla */
+      flex-direction: column; /* Para que el texto quede arriba y la imagen abajo */
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
       margin: 0;
     }
+
     h1 {
       color: green; /* Letras verdes */
-      font-size: 50px;
+      font-size: 60px;
       font-family: Arial, sans-serif;
+      text-align: center;
+      animation: brillo 2s infinite linear;
+    }
+
+    /* Efecto de brillitos */
+    @keyframes brillo {
+      0% {
+        text-shadow: 0 0 5px white, 0 0 10px lime, 0 0 20px yellow;
+      }
+      50% {
+        text-shadow: 0 0 10px white, 0 0 20px lime, 0 0 40px yellow;
+      }
+      100% {
+        text-shadow: 0 0 5px white, 0 0 10px lime, 0 0 20px yellow;
+      }
+    }
+
+    img {
+      width: 200px; /* Tamaño del osito */
+      margin-top: 20px; /* Espacio entre el texto y la imagen */
     }
   </style>
 </head>
 <body>
-  <h1>Hola, bienvenidos</h1>
+  <h1>✨ Hola, bienvenidos ✨</h1>
+  <img src="https://i.pinimg.com/originals/d8/f2/05/d8f205fe62e3a63c46e6a6a31f33a04d.png" alt="Osito blanco">
 </body>
 </html>
